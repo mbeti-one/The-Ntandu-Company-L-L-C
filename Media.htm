@@ -1,21 +1,78 @@
-html
-CopyEdit
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Exclusive Content</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Library — The Ntandu Company LLC</title>
+    <meta name="description" content="Exclusive content library for The Ntandu Company LLC customers.">
+    <!-- Remove this once the page has real links and should be indexed. -->
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <style>
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.5;
+            color: #1a1a1a;
+            background-color: #f4f4f4;
+        }
+
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 24px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        h2 {
+            margin-bottom: 4px;
+            font-size: 1.1rem;
+        }
+
+        ul {
+            margin-top: 0;
+            padding-left: 1.25rem;
+        }
+
+        .pending {
+            color: #555555;
+            font-style: italic;
+        }
+
+        a {
+            color: #007bff;
+        }
+    </style>
 </head>
 <body>
-    <h1>Content Library</h1>
+    <main>
+        <h1>Content Library</h1>
 
-    <h2>Marketing</h2>
-    <ul>
-        <li><a href="https://drive.google.com/drive/folders/YOUR_FOLDER_ID" target="_blank">March 26, 2025 - 30 min</a></li>
-        <li><a href="https://drive.google.com/drive/folders/YOUR_FOLDER_ID" target="_blank">March 25, 2025 - 15 min</a></li>
-    </ul>
-    <h2>Coding</h2>
-    <ul>
-        <li><a href="https://drive.google.com/drive/folders/YOUR_FOLDER_ID" target="_blank">March 20, 2025 - 45 min</a></li>
-    </ul>
+        <!--
+            TODO(content): replace each "Link coming soon" line with the real Google
+            Drive folder link once it exists. The old placeholders pointed at
+            https://drive.google.com/drive/folders/YOUR_FOLDER_ID, which is not a
+            valid folder.
+        -->
+        <h2>Marketing</h2>
+        <ul>
+            <li>March 26, 2025 — 30 min <span class="pending">(link coming soon)</span></li>
+            <li>March 25, 2025 — 15 min <span class="pending">(link coming soon)</span></li>
+        </ul>
+
+        <h2>Coding</h2>
+        <ul>
+            <li>March 20, 2025 — 45 min <span class="pending">(link coming soon)</span></li>
+        </ul>
+
+        <p><a href="index.html">Back to the store</a></p>
+    </main>
 </body>
 </html>
